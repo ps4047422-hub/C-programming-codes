@@ -1,0 +1,7 @@
+#include <stdio.h>
+int main() {
+    int arr[] = {12, 45, 7, 89, 23}, n = 5, min = arr[0];
+    for (int i = 1; i < n; i++) if (arr[i] < min) min = arr[i];
+    printf("Smallest element = %d\n", min);
+    return 0;
+}
